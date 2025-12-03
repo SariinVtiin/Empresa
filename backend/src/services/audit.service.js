@@ -31,17 +31,14 @@ const AuditService = {
 
         if (filters.user_id) {
             query += ' AND al.user_id = ?';
-            params.push(filters.user_id);
+            params.push(parseInt(filters.user_id));
         }
 
         query += ' ORDER BY al.created_at DESC';
 
-        if (filters.limit) {
-            query += ' LIMIT ?';
-            params.push(parseInt(filters.limit));
-        } else {
-            query += ' LIMIT 100';
-        }
+        // LIMIT direto na query (sem placeholder) para evitar erro do MySQL2
+        const limit = parseInt(filters.limit) || 100;
+        query += ` LIMIT ${limit}`;
 
         const [rows] = await db.execute(query, params);
         return rows;

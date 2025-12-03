@@ -11,6 +11,7 @@ const companyRoutes = require('./routes/company.routes');
 const passwordRoutes = require('./routes/password.routes');
 const userRoutes = require('./routes/user.routes');
 const statsRoutes = require('./routes/stats.routes');
+const logsRoutes = require('./routes/logs.routes');
 
 const app = express();
 
@@ -37,7 +38,7 @@ app.use('/api/companies', companyRoutes);
 app.use('/api/passwords', passwordRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/stats', statsRoutes);
-app.use('/api/logs', statsRoutes);
+app.use('/api/logs', logsRoutes);
 app.use('/api/tags', passwordRoutes);
 
 // Rota raiz
