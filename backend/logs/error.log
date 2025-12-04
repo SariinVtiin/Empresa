@@ -1,0 +1,3 @@
+{"level":"error","message":"📤 Resposta com erro 5xx","method":"GET","response":{"error":"Erro ao revelar senha"},"responseTime":"100ms","statusCode":500,"timestamp":"2025-12-03 18:50:02","url":"/api/passwords/1/reveal","user":{"id":2}}
+{"level":"error","message":"📤 Resposta com erro 5xx","method":"GET","response":{"error":"Erro ao revelar senha"},"responseTime":"97ms","statusCode":500,"timestamp":"2025-12-03 18:50:04","url":"/api/passwords/1/reveal","user":{"id":2}}
+{"level":"error","message":"📤 Resposta com erro 5xx","method":"GET","response":{"error":"Erro ao revelar senha"},"responseTime":"96ms","statusCode":500,"timestamp":"2025-12-03 18:50:14","url":"/api/passwords/1/reveal","user":{"id":2}}
