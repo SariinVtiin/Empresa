@@ -139,3 +139,5 @@
 {"level":"http","message":"GET /api/passwords 304 76.456 ms - -","timestamp":"2025-12-04 14:31:04"}
 {"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-04 14:31:41","url":"/api/tags","user":{"id":2}}
 {"level":"http","message":"GET /api/tags 304 6.773 ms - -","timestamp":"2025-12-04 14:31:41"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-04 14:44:22"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-04 14:44:22"}

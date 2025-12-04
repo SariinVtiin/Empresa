@@ -301,6 +301,13 @@ const App = {
                                 </svg>
                                 Empresas
                             </a>
+                            <a class="nav-item" data-page="tags" href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                                    <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                </svg>
+                                Tags
+                            </a>
                             <a class="nav-item" data-page="users" href="#">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
@@ -472,6 +479,9 @@ const App = {
             case 'companies':
                 await Companies.load();
                 break;
+            case 'tags':
+                await Tags.load();
+                break;
             case 'users':
                 await Users.load();
                 break;
@@ -540,14 +550,7 @@ const App = {
                 <div class="card-header">
                     <h2 class="card-title">Senhas</h2>
                     ${isAdmin ? `
-                    <div style="display: flex; gap: 0.5rem;">
-                        <button class="btn btn-secondary btn-sm" id="manage-tags-btn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
-                                <line x1="7" y1="7" x2="7.01" y2="7"></line>
-                            </svg>
-                            Tags
-                        </button>
+                    <div class="card-header-actions">
                         <button class="btn btn-primary btn-sm" id="new-password-btn">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <line x1="12" y1="5" x2="12" y2="19"></line>
@@ -570,11 +573,6 @@ const App = {
         const newPwdBtn = document.getElementById('new-password-btn');
         if (newPwdBtn) {
             newPwdBtn.addEventListener('click', () => Passwords.showCreateModal());
-        }
-        
-        const tagsBtn = document.getElementById('manage-tags-btn');
-        if (tagsBtn) {
-            tagsBtn.addEventListener('click', () => Passwords.showTagsModal());
         }
 
         await Passwords.load();

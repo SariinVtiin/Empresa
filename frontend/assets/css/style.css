@@ -1114,3 +1114,214 @@ input[type="color"]::-webkit-color-swatch {
     border: none;
     border-radius: calc(var(--border-radius) - 4px);
 }
+
+/* ==================== */
+/* TAGS GRID            */
+/* ==================== */
+
+.tags-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.tag-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius);
+    transition: all 0.2s;
+}
+
+.tag-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+}
+
+.tag-card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.tag-card-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tag-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.tag-card-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--gray-800);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tag-card-desc {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+    margin: 0.25rem 0 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tag-card-actions {
+    display: flex;
+    gap: 0.25rem;
+}
+
+/* ==================== */
+/* ICON UPLOAD          */
+/* ==================== */
+
+.icon-upload-area {
+    border: 2px dashed var(--gray-300);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--gray-50);
+}
+
+.icon-upload-area:hover {
+    border-color: var(--primary);
+    background: white;
+}
+
+.icon-upload-area.drag-over {
+    border-color: var(--primary);
+    background: rgba(59, 130, 246, 0.05);
+}
+
+.icon-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    position: relative;
+}
+
+.icon-preview svg {
+    color: var(--gray-400);
+}
+
+.icon-preview span {
+    font-size: 0.875rem;
+    color: var(--gray-500);
+}
+
+.icon-preview img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--gray-200);
+}
+
+.btn-remove-icon {
+    position: absolute;
+    top: -8px;
+    right: calc(50% - 48px);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--danger);
+    color: white;
+    border: none;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-remove-icon:hover {
+    background: #dc2626;
+}
+
+.form-hint {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    color: var(--gray-500);
+}
+
+/* ==================== */
+/* FORM ROW             */
+/* ==================== */
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-control-color {
+    width: 100%;
+    height: 42px;
+    padding: 4px;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    background: white;
+}
+
+.form-control-color::-webkit-color-swatch-wrapper {
+    padding: 2px;
+}
+
+.form-control-color::-webkit-color-swatch {
+    border: none;
+    border-radius: 4px;
+}
+
+/* ==================== */
+/* TAG IN PASSWORD LIST */
+/* ==================== */
+
+.password-tags .tag-with-icon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.password-tags .tag-with-icon img {
+    width: 14px;
+    height: 14px;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.tag-icon-fallback {
+    width: 14px;
+    height: 14px;
+    font-size: 0.6rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

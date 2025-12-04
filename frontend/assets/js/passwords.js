@@ -25,6 +25,22 @@ const Passwords = {
         }
     },
 
+    renderTagHtml(tag) {
+        if (tag.icon) {
+            return `
+                <span class="tag-with-icon" style="background: ${tag.color}20; color: ${tag.color}">
+                    <img src="${tag.icon}" alt="${this.escapeHtml(tag.name)}" onerror="this.style.display='none'">
+                    ${this.escapeHtml(tag.name)}
+                </span>
+            `;
+        }
+        return `
+            <span class="tag" style="background: ${tag.color}20; color: ${tag.color}; font-size: 0.7rem; padding: 0.1rem 0.4rem;">
+                ${this.escapeHtml(tag.name)}
+            </span>
+        `;
+    },
+
     render() {
         const container = document.getElementById('passwords-list');
         if (!container) return;
@@ -88,11 +104,7 @@ const Passwords = {
                     <div class="password-username">${this.escapeHtml(pwd.username)} • ${this.escapeHtml(pwd.company_name || '')}${pwd.folder_name ? ' / ' + this.escapeHtml(pwd.folder_name) : ''}</div>
                     ${pwd.tags && pwd.tags.length > 0 ? `
                         <div class="password-tags" style="margin-top: 0.25rem;">
-                            ${pwd.tags.map(t => `
-                                <span class="tag" style="background: ${t.color}20; color: ${t.color}; font-size: 0.7rem; padding: 0.1rem 0.4rem;">
-                                    ${this.escapeHtml(t.name)}
-                                </span>
-                            `).join('')}
+                            ${pwd.tags.map(t => this.renderTagHtml(t)).join('')}
                         </div>
                     ` : ''}
                 </div>
@@ -209,7 +221,7 @@ const Passwords = {
 
     async loadFilterFolders(companyId) {
         const select = document.getElementById('filter-folder');
-        if (!select) return;
+        if (!select || !companyId) return;
 
         try {
             const company = await API.companies.get(companyId);
@@ -270,7 +282,10 @@ const Passwords = {
         const tagsCheckboxes = this.tags.map(t => `
             <label class="tag-checkbox">
                 <input type="checkbox" name="tags" value="${t.id}">
-                <span class="tag" style="background: ${t.color}20; color: ${t.color}">${this.escapeHtml(t.name)}</span>
+                <span class="tag-with-icon" style="background: ${t.color}20; color: ${t.color}; cursor: pointer;">
+                    ${t.icon ? `<img src="${t.icon}" alt="" style="width:16px;height:16px;border-radius:2px;">` : ''}
+                    ${this.escapeHtml(t.name)}
+                </span>
             </label>
         `).join('');
 
@@ -329,7 +344,7 @@ const Passwords = {
                     <div class="form-group">
                         <label>Tags</label>
                         <div class="tags-container">
-                            ${tagsCheckboxes || '<span class="text-muted">Nenhuma tag cadastrada</span>'}
+                            ${tagsCheckboxes || '<span class="text-muted">Nenhuma tag cadastrada. <a href="#" id="goto-tags">Criar tags</a></span>'}
                         </div>
                     </div>
                     <div class="form-group">
@@ -359,7 +374,10 @@ const Passwords = {
             const tagsCheckboxes = this.tags.map(t => `
                 <label class="tag-checkbox">
                     <input type="checkbox" name="tags" value="${t.id}" ${pwdTagIds.includes(t.id) ? 'checked' : ''}>
-                    <span class="tag" style="background: ${t.color}20; color: ${t.color}">${this.escapeHtml(t.name)}</span>
+                    <span class="tag-with-icon" style="background: ${t.color}20; color: ${t.color}; cursor: pointer;">
+                        ${t.icon ? `<img src="${t.icon}" alt="" style="width:16px;height:16px;border-radius:2px;">` : ''}
+                        ${this.escapeHtml(t.name)}
+                    </span>
                 </label>
             `).join('');
 
@@ -462,6 +480,15 @@ const Passwords = {
         const saveBtn = document.getElementById('save-pwd-btn');
         if (saveBtn) {
             saveBtn.addEventListener('click', () => this.save());
+        }
+
+        const gotoTags = document.getElementById('goto-tags');
+        if (gotoTags) {
+            gotoTags.addEventListener('click', (e) => {
+                e.preventDefault();
+                App.closeModal();
+                App.showPage('tags');
+            });
         }
     },
 
@@ -572,66 +599,6 @@ const Passwords = {
         }
         document.getElementById('pwd-password').value = password;
         document.getElementById('pwd-password').type = 'text';
-    },
-
-    async showTagsModal() {
-        try {
-            const tags = await API.tags.list();
-            
-            App.openModal(`
-                <div class="modal-header">
-                    <h3 class="modal-title">Gerenciar Tags</h3>
-                    <button class="modal-close">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                        </svg>
-                    </button>
-                </div>
-                <div class="modal-body">
-                    <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
-                        <input type="text" id="new-tag-name" class="form-control" placeholder="Nome da tag">
-                        <input type="color" id="new-tag-color" value="#3b82f6" style="width: 50px; height: 38px; padding: 2px; border: 1px solid var(--gray-300); border-radius: var(--border-radius);">
-                        <button class="btn btn-primary" id="add-tag-btn">Adicionar</button>
-                    </div>
-                    
-                    <div id="tags-list">
-                        ${tags.length === 0 ? '<p class="text-muted">Nenhuma tag cadastrada.</p>' : 
-                        tags.map(tag => `
-                            <div style="display: flex; align-items: center; justify-content: space-between; padding: 0.5rem; border: 1px solid var(--gray-200); border-radius: var(--border-radius); margin-bottom: 0.5rem;">
-                                <span class="tag" style="background: ${tag.color}20; color: ${tag.color};">
-                                    ${this.escapeHtml(tag.name)}
-                                </span>
-                            </div>
-                        `).join('')}
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button class="btn btn-secondary" data-action="cancel">Fechar</button>
-                </div>
-            `);
-
-            document.getElementById('add-tag-btn').addEventListener('click', async () => {
-                const name = document.getElementById('new-tag-name').value.trim();
-                const color = document.getElementById('new-tag-color').value;
-                
-                if (!name) {
-                    Toast.error('Digite o nome da tag');
-                    return;
-                }
-
-                try {
-                    await API.tags.create({ name, color });
-                    Toast.success('Tag criada com sucesso');
-                    this.tags = await API.tags.list();
-                    this.showTagsModal();
-                } catch (error) {
-                    Toast.error(error.message);
-                }
-            });
-        } catch (error) {
-            Toast.error('Erro ao carregar tags');
-        }
     },
 
     escapeHtml(text) {

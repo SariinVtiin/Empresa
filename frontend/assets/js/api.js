@@ -103,7 +103,6 @@ const API = {
         list: (filters = {}) => {
             const params = new URLSearchParams();
             
-            // Só adiciona parâmetros que têm valor
             if (filters.company_id) params.append('company_id', filters.company_id);
             if (filters.folder_id) params.append('folder_id', filters.folder_id);
             if (filters.tag_id) params.append('tag_id', filters.tag_id);
@@ -132,6 +131,15 @@ const API = {
         delete: (id) => API.delete(`/users/${id}`)
     },
     
+    // Tags
+    tags: {
+        list: () => API.get('/tags'),
+        get: (id) => API.get(`/tags/${id}`),
+        create: (data) => API.post('/tags', data),
+        update: (id, data) => API.put(`/tags/${id}`, data),
+        delete: (id) => API.delete(`/tags/${id}`)
+    },
+    
     // Stats
     stats: () => API.get('/stats'),
     
@@ -144,11 +152,5 @@ const API = {
         
         const query = params.toString();
         return API.get(`/logs${query ? '?' + query : ''}`);
-    },
-    
-    // Tags
-    tags: {
-        list: () => API.get('/tags'),
-        create: (data) => API.post('/tags', data)
     }
 };
