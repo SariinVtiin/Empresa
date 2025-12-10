@@ -1024,28 +1024,209 @@ tr:hover {
 }
 
 /* ==================== */
-/* TAG CHECKBOX         */
+/* TAG SELECTION - VERSÃO COMPACTA */
 /* ==================== */
 
 .tags-container {
+    background: var(--gray-50);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--border-radius);
+    padding: 0.75rem;
+    min-height: auto;
+    max-height: none;
+}
+
+/* Header com contador e botão limpar */
+.tags-selection-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.selection-count {
+    font-size: 0.8rem;
+    color: var(--gray-600);
+    font-weight: 500;
+}
+
+#tags-selected-count {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+/* Botão limpar discreto */
+.btn-clear-tags {
+    background: none;
+    border: none;
+    color: var(--gray-500);
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.btn-clear-tags:hover {
+    color: var(--danger);
+}
+
+/* Container das tags com altura limitada */
+.tags-list {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
+    max-height: 100px;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
 }
 
+.tags-list.expanded {
+    max-height: 500px;
+}
+
+/* Botão "Ver mais/menos" */
+.btn-toggle-tags {
+    width: 100%;
+    margin-top: 0.75rem;
+    padding: 0.5rem;
+    background: white;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--border-radius);
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+}
+
+.btn-toggle-tags:hover {
+    background: var(--gray-50);
+    border-color: var(--primary);
+}
+
+.btn-toggle-tags svg {
+    width: 14px;
+    height: 14px;
+    transition: transform 0.2s;
+}
+
+.btn-toggle-tags.expanded svg {
+    transform: rotate(180deg);
+}
+
+/* Tag checkbox - VERSÃO COMPACTA */
 .tag-checkbox {
     display: inline-flex;
-    align-items: center;
     cursor: pointer;
+    margin: 0;
 }
 
 .tag-checkbox input[type="checkbox"] {
     display: none;
 }
 
+/* Tag visual - MENOR */
+.tag-checkbox .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 1.5px solid transparent;
+    opacity: 0.65;
+    position: relative;
+}
+
+/* Check icon - MENOR */
+.tag-checkbox .tag::before {
+    content: '✓';
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    flex-shrink: 0;
+}
+
+/* Estado selecionado */
 .tag-checkbox input[type="checkbox"]:checked + .tag {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
+    opacity: 1;
+    border-color: currentColor;
+    box-shadow: 0 2px 8px currentColor;
+}
+
+.tag-checkbox input[type="checkbox"]:checked + .tag::before {
+    display: flex;
+    background-color: currentColor;
+}
+
+/* Hover */
+.tag-checkbox:hover .tag {
+    opacity: 1;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estado ativo (clique) */
+.tag-checkbox:active .tag {
+    transform: translateY(0);
+}
+
+/* Animação do contador */
+@keyframes pulseCount {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+/* Mensagem de estado vazio */
+.empty-tags-message {
+    text-align: center;
+    padding: 1rem;
+    color: var(--gray-500);
+    font-size: 0.875rem;
+}
+
+.empty-tags-message a {
+    color: var(--primary);
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.empty-tags-message a:hover {
+    color: var(--primary-dark);
+}
+
+/* Scrollbar customizada (se expandido) */
+.tags-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.tags-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.tags-list::-webkit-scrollbar-thumb {
+    background: var(--gray-300);
+    border-radius: 3px;
+}
+
+.tags-list::-webkit-scrollbar-thumb:hover {
+    background: var(--gray-400);
 }
 
 /* ==================== */

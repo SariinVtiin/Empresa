@@ -141,3 +141,215 @@
 {"level":"http","message":"GET /api/tags 304 6.773 ms - -","timestamp":"2025-12-04 14:31:41"}
 {"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-04 14:44:22"}
 {"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-04 14:44:22"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-04 14:47:43"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-04 14:47:43"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"GET","response":{"code":"TOKEN_EXPIRED","error":"Sessão expirada"},"responseTime":"12ms","statusCode":401,"timestamp":"2025-12-04 14:50:44","url":"/api/tags","user":null}
+{"level":"http","message":"GET /api/tags 401 16.174 ms - 51","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET / 304 5.873 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/css/style.css 304 3.931 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/api.js 304 11.177 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/auth.js 304 7.536 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/session.js 304 11.099 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/users.js 304 20.592 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/passwords.js 304 8.962 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/companies.js 304 7.425 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/tags.js 304 9.319 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/trash.js 304 10.608 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/logs.js 304 13.376 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"GET /assets/js/app.js 304 14.073 ms - -","timestamp":"2025-12-04 14:50:44"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"189ms","statusCode":200,"timestamp":"2025-12-04 14:50:50","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 200 189.569 ms - 260","timestamp":"2025-12-04 14:50:50"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"15ms","statusCode":200,"timestamp":"2025-12-04 14:50:58","url":"/api/auth/verify-2fa","user":null}
+{"level":"http","message":"POST /api/auth/verify-2fa 200 15.470 ms - 304","timestamp":"2025-12-04 14:50:58"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"41ms","statusCode":200,"timestamp":"2025-12-04 14:50:58","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 41.989 ms - -","timestamp":"2025-12-04 14:50:58"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"34ms","statusCode":200,"timestamp":"2025-12-04 14:50:58","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 35.060 ms - -","timestamp":"2025-12-04 14:50:58"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"51ms","statusCode":200,"timestamp":"2025-12-04 14:50:58","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 52.102 ms - -","timestamp":"2025-12-04 14:50:58"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"46ms","statusCode":200,"timestamp":"2025-12-04 14:50:58","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 304 47.128 ms - -","timestamp":"2025-12-04 14:50:58"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-04 14:51:00","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 6.685 ms - -","timestamp":"2025-12-04 14:51:00"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-10 13:37:36"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-10 13:37:36"}
+{"level":"http","message":"GET / 200 119.328 ms - 928","timestamp":"2025-12-10 13:38:02"}
+{"level":"http","message":"GET /assets/js/auth.js 200 185.575 ms - 1975","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/js/api.js 200 401.831 ms - 5091","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/js/session.js 200 493.497 ms - 4189","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/css/style.css 200 553.873 ms - 24571","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/js/passwords.js 200 629.458 ms - 28566","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/js/companies.js 200 856.396 ms - 15554","timestamp":"2025-12-10 13:38:03"}
+{"level":"http","message":"GET /assets/js/users.js 200 691.287 ms - 14645","timestamp":"2025-12-10 13:38:04"}
+{"level":"http","message":"GET /assets/js/tags.js 200 476.829 ms - 19083","timestamp":"2025-12-10 13:38:04"}
+{"level":"http","message":"GET /assets/js/logs.js 200 269.874 ms - 4752","timestamp":"2025-12-10 13:38:04"}
+{"level":"http","message":"GET /assets/js/trash.js 200 352.571 ms - 11376","timestamp":"2025-12-10 13:38:04"}
+{"level":"http","message":"GET /assets/js/app.js 200 175.802 ms - 31660","timestamp":"2025-12-10 13:38:04"}
+{"level":"http","message":"GET /favicon.ico 404 6.485 ms - 150","timestamp":"2025-12-10 13:38:04"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"POST","response":{"error":"Credenciais inválidas"},"responseTime":"426ms","statusCode":401,"timestamp":"2025-12-10 13:38:22","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 401 429.149 ms - 34","timestamp":"2025-12-10 13:38:22"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"POST","response":{"error":"Credenciais inválidas"},"responseTime":"5ms","statusCode":401,"timestamp":"2025-12-10 13:38:25","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 401 5.808 ms - 34","timestamp":"2025-12-10 13:38:25"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"POST","response":{"error":"Credenciais inválidas. 3 tentativa(s) restante(s)."},"responseTime":"159ms","statusCode":401,"timestamp":"2025-12-10 13:39:16","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 401 160.188 ms - 63","timestamp":"2025-12-10 13:39:16"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"100ms","statusCode":200,"timestamp":"2025-12-10 13:39:20","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 200 101.758 ms - 260","timestamp":"2025-12-10 13:39:20"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"14ms","statusCode":200,"timestamp":"2025-12-10 13:41:02","url":"/api/auth/verify-2fa","user":null}
+{"level":"http","message":"POST /api/auth/verify-2fa 200 14.779 ms - 304","timestamp":"2025-12-10 13:41:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"50ms","statusCode":200,"timestamp":"2025-12-10 13:41:02","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 200 51.097 ms - 49","timestamp":"2025-12-10 13:41:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"64ms","statusCode":200,"timestamp":"2025-12-10 13:41:02","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 200 65.044 ms - 431","timestamp":"2025-12-10 13:41:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"65ms","statusCode":200,"timestamp":"2025-12-10 13:41:02","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 200 66.426 ms - 534","timestamp":"2025-12-10 13:41:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"98ms","statusCode":200,"timestamp":"2025-12-10 13:41:02","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 200 99.451 ms - 1289","timestamp":"2025-12-10 13:41:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"4ms","statusCode":200,"timestamp":"2025-12-10 13:43:00","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 5.468 ms - -","timestamp":"2025-12-10 13:43:00"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-10 13:43:01","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 6.066 ms - -","timestamp":"2025-12-10 13:43:01"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-10 13:43:01","url":"/api/users","user":{"id":2}}
+{"level":"http","message":"GET /api/users 200 6.915 ms - 147","timestamp":"2025-12-10 13:43:01"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"8ms","statusCode":200,"timestamp":"2025-12-10 13:43:02","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 9.212 ms - -","timestamp":"2025-12-10 13:43:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"4ms","statusCode":200,"timestamp":"2025-12-10 13:43:05","url":"/api/users","user":{"id":2}}
+{"level":"http","message":"GET /api/users 304 4.420 ms - -","timestamp":"2025-12-10 13:43:05"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"8ms","statusCode":200,"timestamp":"2025-12-10 13:43:05","url":"/api/logs?limit=100","user":{"id":2}}
+{"level":"http","message":"GET /api/logs?limit=100 200 11.493 ms - 24334","timestamp":"2025-12-10 13:43:05"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"5ms","statusCode":200,"timestamp":"2025-12-10 13:43:06","url":"/api/users","user":{"id":2}}
+{"level":"http","message":"GET /api/users 304 6.662 ms - -","timestamp":"2025-12-10 13:43:06"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"5ms","statusCode":200,"timestamp":"2025-12-10 13:43:06","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 6.495 ms - -","timestamp":"2025-12-10 13:43:06"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"13ms","statusCode":200,"timestamp":"2025-12-10 13:43:06","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 13.671 ms - -","timestamp":"2025-12-10 13:43:06"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"11ms","statusCode":200,"timestamp":"2025-12-10 13:43:06","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 11.990 ms - -","timestamp":"2025-12-10 13:43:06"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"POST","response":{"code":"TOKEN_EXPIRED","error":"Sessão expirada"},"responseTime":"5ms","statusCode":401,"timestamp":"2025-12-10 13:58:17","url":"/api/auth/logout","user":null}
+{"level":"http","message":"POST /api/auth/logout 401 6.724 ms - 51","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET / 304 6.028 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/css/style.css 304 5.945 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/api.js 304 4.683 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/auth.js 304 4.168 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/session.js 304 3.627 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/passwords.js 304 3.739 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/companies.js 304 6.089 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/users.js 304 4.104 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/tags.js 304 3.697 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/trash.js 304 1.608 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/logs.js 304 2.278 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"GET /assets/js/app.js 304 1.633 ms - -","timestamp":"2025-12-10 13:58:17"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"129ms","statusCode":200,"timestamp":"2025-12-10 14:07:48","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 200 129.533 ms - 260","timestamp":"2025-12-10 14:07:48"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"21ms","statusCode":200,"timestamp":"2025-12-10 14:08:02","url":"/api/auth/verify-2fa","user":null}
+{"level":"http","message":"POST /api/auth/verify-2fa 200 22.255 ms - 304","timestamp":"2025-12-10 14:08:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"31ms","statusCode":200,"timestamp":"2025-12-10 14:08:02","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 35.015 ms - -","timestamp":"2025-12-10 14:08:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"37ms","statusCode":200,"timestamp":"2025-12-10 14:08:02","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 38.606 ms - -","timestamp":"2025-12-10 14:08:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"54ms","statusCode":200,"timestamp":"2025-12-10 14:08:02","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 57.523 ms - -","timestamp":"2025-12-10 14:08:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"40ms","statusCode":200,"timestamp":"2025-12-10 14:08:02","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 304 41.616 ms - -","timestamp":"2025-12-10 14:08:02"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-10 14:09:10"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-10 14:09:10"}
+{"level":"http","message":"GET / 304 10.819 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/api.js 304 10.203 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/auth.js 304 18.944 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/session.js 304 13.996 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/css/style.css 200 53.651 ms - 27888","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/users.js 304 14.191 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/companies.js 304 44.161 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/passwords.js 200 76.206 ms - 33115","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/tags.js 304 55.529 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/trash.js 304 50.538 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/logs.js 304 6.766 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"GET /assets/js/app.js 304 27.950 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"109ms","statusCode":200,"timestamp":"2025-12-10 14:11:07","url":"/api/auth/me","user":{"id":2}}
+{"level":"http","message":"GET /api/auth/me 200 110.390 ms - 203","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"65ms","statusCode":200,"timestamp":"2025-12-10 14:11:07","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 102.947 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"127ms","statusCode":200,"timestamp":"2025-12-10 14:11:07","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 128.296 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"125ms","statusCode":200,"timestamp":"2025-12-10 14:11:07","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 126.296 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"139ms","statusCode":200,"timestamp":"2025-12-10 14:11:07","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 304 145.099 ms - -","timestamp":"2025-12-10 14:11:07"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-10 14:11:35","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 7.174 ms - -","timestamp":"2025-12-10 14:11:35"}
+{"level":"http","message":"DELETE /api/tags/4 404 4.070 ms - 152","timestamp":"2025-12-10 14:11:38"}
+{"level":"http","message":"DELETE /api/tags/7 404 3.604 ms - 152","timestamp":"2025-12-10 14:11:42"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"20ms","statusCode":200,"timestamp":"2025-12-10 14:11:45","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 22.983 ms - -","timestamp":"2025-12-10 14:11:45"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"16ms","statusCode":200,"timestamp":"2025-12-10 14:11:45","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 18.383 ms - -","timestamp":"2025-12-10 14:11:45"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"29ms","statusCode":200,"timestamp":"2025-12-10 14:11:45","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 30.179 ms - -","timestamp":"2025-12-10 14:11:45"}
+{"level":"warn","message":"📤 Resposta com erro 4xx","method":"GET","response":{"code":"TOKEN_EXPIRED","error":"Sessão expirada"},"responseTime":"3ms","statusCode":401,"timestamp":"2025-12-10 14:22:02","url":"/api/companies","user":null}
+{"level":"http","message":"GET /api/companies 401 4.853 ms - 51","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET / 304 2.728 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/css/style.css 304 7.940 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/api.js 304 8.893 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/auth.js 304 9.666 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/session.js 304 9.074 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/passwords.js 304 23.982 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/users.js 304 20.691 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/tags.js 304 15.447 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/companies.js 304 14.199 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/trash.js 304 32.343 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/logs.js 304 22.082 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"level":"http","message":"GET /assets/js/app.js 304 25.335 ms - -","timestamp":"2025-12-10 14:22:02"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-10 14:54:02"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-10 14:54:02"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"216ms","statusCode":200,"timestamp":"2025-12-10 14:54:12","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 200 219.528 ms - 260","timestamp":"2025-12-10 14:54:12"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"28ms","statusCode":200,"timestamp":"2025-12-10 14:54:27","url":"/api/auth/verify-2fa","user":null}
+{"level":"http","message":"POST /api/auth/verify-2fa 200 29.597 ms - 304","timestamp":"2025-12-10 14:54:27"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"95ms","statusCode":200,"timestamp":"2025-12-10 14:54:27","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 97.114 ms - -","timestamp":"2025-12-10 14:54:27"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"100ms","statusCode":200,"timestamp":"2025-12-10 14:54:27","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 101.352 ms - -","timestamp":"2025-12-10 14:54:27"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"76ms","statusCode":200,"timestamp":"2025-12-10 14:54:27","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 76.848 ms - -","timestamp":"2025-12-10 14:54:27"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"72ms","statusCode":200,"timestamp":"2025-12-10 14:54:27","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 304 72.930 ms - -","timestamp":"2025-12-10 14:54:27"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"5ms","statusCode":200,"timestamp":"2025-12-10 14:54:30","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 5.968 ms - -","timestamp":"2025-12-10 14:54:30"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"6ms","statusCode":200,"timestamp":"2025-12-10 14:54:32","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 6.800 ms - -","timestamp":"2025-12-10 14:54:32"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"15ms","statusCode":200,"timestamp":"2025-12-10 14:54:34","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 16.013 ms - -","timestamp":"2025-12-10 14:54:34"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"23ms","statusCode":200,"timestamp":"2025-12-10 14:54:34","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 304 24.154 ms - -","timestamp":"2025-12-10 14:54:34"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"29ms","statusCode":200,"timestamp":"2025-12-10 14:54:34","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 304 30.249 ms - -","timestamp":"2025-12-10 14:54:34"}
+{"environment":"development","level":"info","message":"🚀 Servidor iniciado","node":"v22.19.0","port":"3000","timestamp":"2025-12-10 14:54:49"}
+{"level":"info","message":"📋 Rotas registradas","routes":["/api/auth","/api/companies","/api/passwords","/api/users","/api/stats","/api/logs","/api/tags"],"timestamp":"2025-12-10 14:54:49"}
+{"level":"http","message":"GET / 200 15.265 ms - 928","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/css/style.css 200 21.870 ms - 28406","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/api.js 200 22.979 ms - 5091","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/passwords.js 200 18.673 ms - 35099","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/auth.js 200 25.279 ms - 1975","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/session.js 200 24.832 ms - 4189","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/companies.js 200 20.715 ms - 15554","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/users.js 200 22.611 ms - 14645","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/tags.js 200 24.437 ms - 19083","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/logs.js 200 19.308 ms - 4752","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/trash.js 200 23.869 ms - 11376","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /assets/js/app.js 200 21.077 ms - 31660","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"GET /favicon.ico 404 2.886 ms - 150","timestamp":"2025-12-10 14:56:44"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"181ms","statusCode":200,"timestamp":"2025-12-10 14:56:55","url":"/api/auth/login","user":null}
+{"level":"http","message":"POST /api/auth/login 200 181.968 ms - 260","timestamp":"2025-12-10 14:56:55"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"POST","responseTime":"13ms","statusCode":200,"timestamp":"2025-12-10 14:57:08","url":"/api/auth/verify-2fa","user":null}
+{"level":"http","message":"POST /api/auth/verify-2fa 200 13.060 ms - 304","timestamp":"2025-12-10 14:57:08"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"38ms","statusCode":200,"timestamp":"2025-12-10 14:57:08","url":"/api/passwords","user":{"id":2}}
+{"level":"http","message":"GET /api/passwords 200 40.837 ms - 1289","timestamp":"2025-12-10 14:57:08"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"45ms","statusCode":200,"timestamp":"2025-12-10 14:57:08","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 200 46.082 ms - 534","timestamp":"2025-12-10 14:57:08"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"48ms","statusCode":200,"timestamp":"2025-12-10 14:57:08","url":"/api/companies","user":{"id":2}}
+{"level":"http","message":"GET /api/companies 200 50.167 ms - 431","timestamp":"2025-12-10 14:57:08"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"50ms","statusCode":200,"timestamp":"2025-12-10 14:57:08","url":"/api/stats","user":{"id":2}}
+{"level":"http","message":"GET /api/stats 200 51.650 ms - 49","timestamp":"2025-12-10 14:57:08"}
+{"level":"http","message":"📤 Resposta bem-sucedida","method":"GET","responseTime":"4ms","statusCode":200,"timestamp":"2025-12-10 14:57:22","url":"/api/tags","user":{"id":2}}
+{"level":"http","message":"GET /api/tags 304 5.433 ms - -","timestamp":"2025-12-10 14:57:22"}
+{"level":"http","message":"DELETE /api/tags/3 404 3.307 ms - 152","timestamp":"2025-12-10 14:57:24"}
+{"level":"http","message":"DELETE /api/tags/3 404 2.881 ms - 152","timestamp":"2025-12-10 14:57:31"}
